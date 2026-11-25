@@ -37,13 +37,17 @@
             "pages": [
               "essentials/overview",
               "essentials/headquarters",
+              "essentials/text-your-cto",
               "essentials/website",
-              "essentials/tasks",
+              "essentials/domains",
+              "essentials/cto-cloud",
               "essentials/finance",
               "essentials/ads",
+              "essentials/videos",
               "essentials/inbox",
               "essentials/files",
               "essentials/settings",
+              "essentials/automation",
               "settings-config/models",
               "essentials/marketplace"
             ]

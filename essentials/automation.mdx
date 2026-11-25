@@ -1,0 +1,94 @@
+---
+title: "Automation"
+icon: "bolt"
+description: "Wake your team on a schedule with cron expressions, or trigger work from other services with a signed webhook. Includes a working request example."
+---
+
+Give your team a routine with schedules, and send it work from other services with webhooks. Both need a paid plan.
+
+Open **Automation** in your business to get started.
+
+## How your agents use automation
+
+A schedule or webhook sends its prompt or message to your team lead, as if you had sent it in the chat. Your lead plans the work and hands it to the right team members.
+
+- Write the prompt or message as a clear job, the same way you would ask in the chat. For example: "Check the inbox for new enquiries and reply to each one."
+- Set your lead permissions to match. An automated run still stops and waits for any approval your permissions require.
+- Follow the results in the lead chat and in your team's tasks.
+
+Create schedules and turn on the webhook yourself from **Automation**.
+
+## Schedules
+
+A schedule wakes your team at set times with a job to do. For example, run a sales report every Monday, or check for new orders every hour.
+
+### Add a schedule
+
+1. Open **Automation** and add a schedule.
+2. Choose when it runs. Pick a preset or enter your own cron expression.
+3. Write the prompt. This is the job your team lead receives each time the schedule runs.
+4. Save the schedule. Check the upcoming run times to confirm it is right.
+
+Presets:
+
+| Preset | Cron expression |
+| --- | --- |
+| Every hour | `0 * * * *` |
+| Daily at 9am | `0 9 * * *` |
+| Weekdays at 9am | `0 9 * * 1-5` |
+| Weekly (Mon 9am) | `0 9 * * 1` |
+
+A cron expression needs five parts: minute, hour, day, month, and weekday. Schedules run in your own time zone.
+
+### Manage schedules
+
+- Turn a schedule off to pause it without deleting it.
+- Edit a schedule to change its timing or prompt.
+- Delete a schedule you no longer need.
+
+Each business has a limit on the number of schedules. Delete one to add another once you reach the limit.
+
+<Warning>
+  Every run uses your usage. Write a specific prompt and avoid running schedules more often than you need.
+</Warning>
+
+Schedules do not run on the Free plan. If you downgrade, you can still turn your schedules off.
+
+## Webhooks
+
+A webhook lets another service send your team a job the moment something happens, like a new order or a failed build.
+
+### Set up the webhook
+
+1. Open **Automation**, select **Webhooks**, and turn the webhook on.
+2. Copy the webhook URL.
+3. Copy the secret. The secret is shown once, so store it somewhere safe.
+4. Add the URL and secret to the service that sends the events.
+
+### Send a message
+
+Send a `POST` request with a JSON body to your webhook URL. Sign the body with your secret using HMAC-SHA256, and send the signature in the `X-Webhook-Signature` header with a `sha256=` prefix.
+
+```bash
+SECRET="your-webhook-secret"
+BODY='{"event":"team.message","payload":{"message":"Hello team"}}'
+SIG="sha256=$(echo -n "$BODY" | openssl dgst -sha256 -hmac "$SECRET" | awk '{print $2}')"
+curl -X POST YOUR_WEBHOOK_URL \
+  -H "Content-Type: application/json" \
+  -H "X-Webhook-Signature: $SIG" \
+  -d "$BODY"
+```
+
+Your team lead receives the message and starts work.
+
+<Note>
+  An identical request sent again within 24 hours is ignored. Change the message to send a new job.
+</Note>
+
+### Rotate the secret
+
+Select **Rotate secret** to get a new secret. The current secret stops working, so update every service that sends to the webhook. Turn the webhook on before rotating.
+
+### Turn the webhook off
+
+Turn the webhook off to stop accepting requests.

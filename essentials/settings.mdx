@@ -1,21 +1,78 @@
 ---
 title: "Settings"
 icon: "cog"
+description: "Configure your AI business: name, site badge, lead permissions, avatars, domain, computer memory, secrets, integrations, and deletion."
 ---
 
-## Business name
+Manage how your AI business is set up. Open **Settings** in your business and choose a section.
+
+## General
+
+### Business name
 
 Update your business name. You can update this as many times as you like.
 
-## Repositories
+### "Built with cto.new" badge
+
+The badge is a small line at the bottom of your site that links to cto.new.
+
+Turn off **Show "Built with cto.new"** to remove the badge from your site.
+
+### Lead permissions
+
+Set which actions your team lead can take without your approval. Changing permissions needs a paid plan.
+
+<Warning>
+  Loosening team lead permissions is likely to lead to substantially increased token usage.
+</Warning>
+
+### Avatars
+
+Turn on avatars to give every member of your team an avatar.
+
+<Warning>
+  Avatars cannot be turned off once they are on.
+</Warning>
+
+### Browser notifications
+
+Turn on browser notifications to hear from your team when you are away from the page.
+
+## Assistant
+
+Link your phone to work with your team away from the app. See [Text your CTO](/essentials/text-your-cto).
+
+## Domain
+
+Search for and buy a domain, connect a domain you already own, and manage DNS records.
+
+If your domain uses external nameservers, edit its DNS records with that provider. Otherwise, ask your agents to update DNS records for you. See [Domains](/essentials/domains).
+
+## Computer
+
+Change the memory of your team's computer if your agents hit memory limits.
+
+## cto cloud
+
+Set up a hosted database for your business and check its usage against your allowance. See [cto cloud](/essentials/cto-cloud).
+
+## Secrets
+
+Securely store the passwords, keys, and environment variables that your team and your live site use. Your team lead may prompt you to enter these here.
+
+Add secrets one at a time, or paste the contents of a `.env` file to add several at once.
+
+## Integrations
+
+### Repositories
 
 Linked repositories require a connected GitHub account.
 
-Here, you can set which repositories in your GitHub account should be used for this AI Business.
+Set which repositories in your GitHub account should be used for this AI Business.
 
-## MCP Servers
+### MCP Servers
 
-Manage which MCP servers are accessible to this project. You can also navigate to the MCP directory to link new MCPs to your account.
+Manage which MCP servers are accessible to this business. Navigate to the MCP directory to link new MCPs to your account.
 
 Set whether your team requires approval before taking actions on the MCP.
 
@@ -23,22 +80,10 @@ Set whether your team requires approval before taking actions on the MCP.
   Setting MCPs to auto can be risky and increases token usage.
 </Warning>
 
-## Lead permissions
+## Danger zone
 
-Set which actions your team lead can take autonomously.
+Delete your business from here.
 
-<Warning>
-  Loosening team lead permissions is likely to lead to substantially uncreased token usage.
-</Warning>
-
-## Environment variables (Secrets)
-
-Securely store secrets and environment variables that your sandbox needs. Your team lead may prompt you to enter these here.
-
-## Schedule
-
-Schedules allow you to trigger your team on a recurring basis.
-
-## Webhooks
-
-Webhooks let external systems trigger your team.
+<Danger>
+  Deleting a business permanently deletes the team and all of its data. This cannot be undone.
+</Danger>
