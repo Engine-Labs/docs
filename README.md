@@ -1,6 +1,6 @@
-# [cto.new](http://cto.new) Docs
+# [co.new](https://co.new) Docs
 
-[cto.new](http://cto.new) docs are powered by Mintlify.
+[co.new](https://co.new) docs are powered by Mintlify.
 
 ### Development
 
