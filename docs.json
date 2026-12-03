@@ -1,30 +1,30 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "willow",
-  "name": "cto.new | Docs",
+  "name": "co.new | Docs",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#C2410C",
+    "light": "#FF7A1F",
+    "dark": "#C2410C"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "/co_favicon.svg",
   "navigation": {
     "global": {
       "anchors": [
         {
           "anchor": "Home",
           "icon": "house",
-          "href": "https://cto.new/"
+          "href": "https://co.new/"
         },
         {
           "anchor": "Documentation",
           "icon": "book-open-cover",
-          "href": "https://docs.cto.new"
+          "href": "https://docs.co.new"
         },
         {
           "anchor": "Changelog",
           "icon": "edit",
-          "href": "https://docs.cto.new/changelog"
+          "href": "https://docs.co.new/changelog"
         }
       ]
     },
@@ -37,10 +37,10 @@
             "pages": [
               "essentials/overview",
               "essentials/headquarters",
-              "essentials/text-your-cto",
+              "essentials/text-co-new",
               "essentials/website",
               "essentials/domains",
-              "essentials/cto-cloud",
+              "essentials/co-cloud",
               "essentials/finance",
               "essentials/ads",
               "essentials/videos",
@@ -79,9 +79,13 @@
       }
     ]
   },
+  "redirects": [
+    { "source": "/essentials/text-your-cto", "destination": "/essentials/text-co-new" },
+    { "source": "/essentials/cto-cloud", "destination": "/essentials/co-cloud" }
+  ],
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/logo/co_light.svg",
+    "dark": "/logo/co_dark.svg"
   },
   "navbar": {
     "links": [
@@ -92,8 +96,8 @@
     ],
     "primary": {
       "type": "button",
-      "label": "Open cto.new",
-      "href": "https://cto.new"
+      "label": "Open co.new",
+      "href": "https://co.new"
     }
   },
   "footer": {
