@@ -55,6 +55,7 @@
           {
             "group": "Integrations",
             "pages": [
+              "integrations/apps",
               "integrations/API",
               "integrations/MCP"
             ]
