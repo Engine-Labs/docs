@@ -46,8 +46,8 @@
               "essentials/videos",
               "essentials/inbox",
               "essentials/files",
-              "essentials/settings",
               "essentials/automation",
+              "essentials/settings",
               "settings-config/models",
               "essentials/marketplace"
             ]

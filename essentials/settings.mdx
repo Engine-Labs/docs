@@ -58,19 +58,27 @@ Set up a hosted database for your business and check its usage against your allo
 
 ## Secrets
 
-Securely store the passwords, keys, and environment variables that your team and your live site use. Your team lead may prompt you to enter these here.
+Store API keys, passwords, and other credentials in **Settings → Secrets**. Your team lead may prompt you to enter them here.
 
-Add secrets one at a time, or paste the contents of a `.env` file to add several at once.
+Select **Add secret**, enter a name and value, and choose where to use it under **Used by**.
 
-## Integrations
+- **Preview and live** (default) shares the value between the preview and the published site.
+- **Preview only** sets the value for the preview.
+- **Live only** sets the value for the published site.
 
-### Repositories
+Your agents can also use the preview's secret values as environment variables in the sandbox. This includes secrets set to **Preview only** or **Preview and live**.
+
+For example, save `DATABASE_URL` twice to let your team test against a separate database. Choose **Preview only** for the test database URL and **Live only** for the production database URL. If the same name also has a shared value, each environment uses its own value when available.
+
+To add several shared values at once, choose **Add from file** and paste the contents of your `.env` file there. Keep the file itself out of the sandbox's public site folder.
+
+## Repositories
 
 Linked repositories require a connected GitHub account.
 
 Set which repositories in your GitHub account should be used for this AI Business.
 
-### MCP Servers
+## MCP Servers
 
 Manage which MCP servers are accessible to this business. Navigate to the MCP directory to link new MCPs to your account.
 
