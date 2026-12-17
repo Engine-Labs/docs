@@ -10,8 +10,20 @@ The co.new connector puts your co.new account inside ChatGPT and Claude. Start a
 
 The connector's address is `https://mcp.co.new/mcp`.
 
-- **ChatGPT:** find co.new in the apps directory and connect it.
-- **Claude:** find co.new under **Settings → Connectors**, or add a custom connector with the address above.
+Add it as a custom connector.
+
+**Claude:**
+
+1. Open **Settings → Connectors** and select **Add custom connector**.
+2. Enter `co.new` as the name and `https://mcp.co.new/mcp` as the URL.
+3. In **Other options**, turn on **Sign in when needed**. co.new asks you to sign in only when a tool uses your account.
+4. Add the connector, then select **Connect**.
+
+**ChatGPT:**
+
+1. Open **Settings → Apps & Connectors** and create a connector.
+2. Enter `https://mcp.co.new/mcp` as the URL, and choose **OAuth** as the authentication.
+3. Create the connector, then connect it.
 
 The chat sends you to co.new to sign in and approve the connection. The connector acts only for the co.new account you sign in with. If you belong to more than one team, the chat asks which team to use.
 
@@ -28,7 +40,7 @@ The chat sends you to co.new to sign in and approve the connection. The connecto
 | Find a domain | Checks which domains are free to buy, with their prices | Pro |
 | Connect a domain | Connects a domain you own and gives the DNS records to add | Pro, paid |
 | Make a video ad | Asks the team to make a video ad for the business | Pro |
-| Run a ChatGPT ad | Drafts a sponsored ChatGPT ad, and launches it only after you approve it | Pro, paid |
+| Run a ChatGPT ad | Drafts a sponsored ChatGPT ad and links it; you launch it on co.new | Pro, paid |
 
 "Pro, paid" tools are not part of a Pro trial. Usage from the chat counts against the same [allowance](/fair-use) as usage in co.new.
 
