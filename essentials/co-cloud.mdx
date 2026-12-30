@@ -10,7 +10,7 @@ Use co cloud to add a hosted database, auth, and file storage to your business w
 
 Ask your team lead to set up a database, or select **Set up a database** on the co cloud settings page.
 
-On the Free plan, the database is a preview without auth and files.
+The Free plan includes a database, but not auth or files.
 
 ## Auth
 
@@ -19,6 +19,39 @@ Upgrade to a paid plan to add sign-in for your site's users.
 ## Files
 
 Upgrade to a paid plan to add file storage for your site.
+
+## Preview and live data
+
+Your business starts with one database. After you publish for the first time, your preview gets its own copy, so your agents can build and test without changing your customers' data.
+
+- **Live** is what your published site uses. It holds your real customers, orders, and uploads.
+- **Preview** is a test copy of your live data. Your agents use it while they work on your site.
+
+<Note>
+  Records added before you first publish stay in your live database, including test records. Ask your team to remove any test records before you publish.
+</Note>
+
+### What happens when you publish
+
+| | When you publish |
+| --- | --- |
+| **Live database** | Gets the database changes your team made for this version, such as new tables or products. Test records in the preview are not copied to it. |
+| **Preview database** | Resets to match your live database. Test records are removed. |
+| **Preview files** | Stay in place, and new files from your live site are copied in. Large files, or some files when there are many new ones, may be missing from the preview. They still work on your live site. |
+
+### Work with live data
+
+Your agents can read your live database and files, including customer records and sign-in accounts. Ask them for reports, analytics, or help with a customer's question. If a number looks wrong, ask whether it came from live or preview data.
+
+Your agents can't edit live data directly. To change it, ask your team to prepare the change, then publish your site.
+
+### Keep backups somewhere else
+
+Don't keep backups, reports, or exports in the preview database or its file storage. Ask your agents to save them in your workspace [files](/essentials/files), outside the public site folder.
+
+### Use your own database
+
+co.new only makes a preview copy of co cloud databases. If you connect a database from another provider, your preview and live site both use it unless you [save a separate value for each](/essentials/settings#secrets).
 
 ## Allowance
 
