@@ -83,7 +83,8 @@
   },
   "redirects": [
     { "source": "/essentials/text-your-cto", "destination": "/essentials/text-co-new" },
-    { "source": "/essentials/cto-cloud", "destination": "/essentials/co-cloud" }
+    { "source": "/essentials/cto-cloud", "destination": "/essentials/co-cloud" },
+    { "source": "/models", "destination": "/settings-config/models" }
   ],
   "logo": {
     "light": "/logo/co_light.svg",
